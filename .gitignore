@@ -1,0 +1,11 @@
+# Anything private must never enter this repo — the anonymization blocklist
+# itself lives OUTSIDE the repo on purpose.
+PRIVATE/
+# Local working docs (French, local paths) — kept on disk, not published
+AGENTS.md
+CHANGELOG.md
+*.local.md
+*.zip
+*.log
+desktop.ini
+Thumbs.db
