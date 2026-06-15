@@ -1,0 +1,8 @@
+# This repo is mostly documentation (lessons, architecture, templates), not a
+# Python project. By default GitHub Linguist ignores Markdown ("prose"), so the
+# two helper hooks made it show "Python 100%". Count Markdown so the language bar
+# reflects what this repo actually is.
+*.md linguist-detectable=true
+
+# Keep the license files out of the language stats (they're boilerplate).
+LICENSE-* linguist-vendored=true
