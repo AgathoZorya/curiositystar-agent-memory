@@ -4,5 +4,10 @@
 # reflects what this repo actually is.
 *.md linguist-detectable=true
 
+# The docs/ folder is the heart of this project (lessons, architecture, worked
+# example), not throwaway documentation. By default GitHub excludes docs/ from
+# language stats — override that so it counts.
+docs/* linguist-documentation=false
+
 # Keep the license files out of the language stats (they're boilerplate).
 LICENSE-* linguist-vendored=true
