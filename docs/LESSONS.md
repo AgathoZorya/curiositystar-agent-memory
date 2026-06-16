@@ -46,6 +46,15 @@ HUMAN / IN PROGRESS / TO LAUNCH / STABLE — updated as part of the same command
 updates the logs. The append-only history answers "why"; the state file answers
 "what now". Merging them produces a file that answers neither.
 
+**Field corroboration (thanks to @yurukusa, who hit the same five in the same
+order):** an independent practitioner running the same setup split this *three*
+ways rather than two — an event log (what happened), a state file (where I am),
+and a separate "waiting on a human" file (what's actually blocked). Worth noting:
+our `STATE.md` already carries WAITING ON HUMAN as its top queue, which is the
+same idea — promoting "blocked on a human" to a first-class, unmissable place,
+whether that's a dedicated file or the lead queue of the state file. The point is
+that "what's blocked on someone else" must never be buried inside "what happened".
+
 ## 4. An automation without a verified heartbeat dies silently
 
 A nightly scraping pipeline, a file watcher, a scheduled task: all three were
